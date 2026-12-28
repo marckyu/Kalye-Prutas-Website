@@ -1,11 +1,127 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="fil">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kalye Prutas</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FF8A00" />
+  <title>Kalye Prutas — Sariwang Prutas sa Kalsada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">
+        <span class="logo-mark">🍃</span>
+        <span class="logo-text">Kalye<span class="accent">Prutas</span></span>
+      </a>
+      <nav class="nav-desktop">
+        <a href="#patok">Patok sa Tinda</a>
+        <a href="#tinda">Mga Tinda</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Order Now</a>
+      </nav>
+      <a href="#tinda" class="btn btn-primary btn-sm nav-mobile">Tinda</a>
+    </div>
+  </header>
 
+  <main>
+    <section id="top" class="hero">
+      <div class="blob blob-mango"></div>
+      <div class="blob blob-leaf"></div>
+      <div class="container hero-inner">
+        <div class="pill">✨ Sariwa mula sa kalsada, direktang sa iyo</div>
+        <h1 class="hero-title">Kalye <span class="gradient-text">Prutas</span></h1>
+        <p class="hero-sub">
+          Sariwang prutas araw-araw, presyong pang-kalye.
+          <strong class="accent">Patok sa tinda, patok sa lasa!</strong>
+        </p>
+        <div class="hero-actions">
+          <a href="#tinda" class="btn btn-primary btn-lg">Tingnan ang Tinda ↓</a>
+          <a href="#patok" class="btn btn-ghost btn-lg">Patok sa Tinda 🔥</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="stat-value">12+</div><div class="stat-label">Uri ng Prutas</div></div>
+          <div class="stat"><div class="stat-value">100%</div><div class="stat-label">Sariwa Araw-araw</div></div>
+          <div class="stat"><div class="stat-value">₱</div><div class="stat-label">Presyong Kalye</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="patok" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Patok sa Tinda</span>
+          <h2 class="section-title">Mga Paborito ng Kalsada</h2>
+          <p class="section-sub">Ito ang laging unang ubos — bilhin agad bago maubusan!</p>
+        </div>
+        <div id="best-sellers" class="grid"></div>
+      </div>
+    </section>
+
+    <section id="tinda" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Mga Tinda</span>
+          <h2 class="section-title">Lahat ng Prutas Ngayon</h2>
+          <p class="section-sub">Piliin ang kategorya o maghanap ng paborito mo.</p>
+        </div>
+
+        <div class="search-wrap">
+          <span class="search-icon">🔍</span>
+          <input id="search" type="text" placeholder="Maghanap ng prutas... (hal. mangga)" autocomplete="off" />
+          <button id="clear-search" class="clear-btn" aria-label="Clear search">✕</button>
+        </div>
+
+        <div id="categories" class="category-bar"></div>
+        <div id="all-fruits" class="grid"></div>
+        <div id="empty" class="empty hidden">
+          <p class="empty-title">Walang nahanap 🍃</p>
+          <p class="empty-sub">Subukan ang ibang salita o kategorya.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3 class="footer-brand">Kalye<span class="accent">Prutas</span></h3>
+        <p class="footer-desc">Sariwang prutas araw-araw, presyong pang-kalye. Patok sa tinda, patok sa lasa!</p>
+      </div>
+      <div>
+        <h4 class="footer-label">Oras ng Bukas</h4>
+        <div class="footer-info">
+          <span class="footer-icon">🕒</span>
+          <div>
+            <p class="footer-strong">Lunes – Linggo</p>
+            <p class="footer-muted">5:00 AM – 8:00 PM</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-label">Lokasyon</h4>
+        <div class="footer-info">
+          <span class="footer-icon">📍</span>
+          <div>
+            <p class="footer-strong">Kalye Prutas Stall</p>
+            <p class="footer-muted">Purok 3, Brgy. Sariwa, Metro Manila</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="copyright">© <span id="year"></span> Kalye Prutas. Lahat ng karapatan nakalaan.</p>
+      <div class="footer-buttons">
+        <a href="https://m.me/kalyeprutas" target="_blank" rel="noreferrer" class="btn btn-primary btn-sm">💬 Messenger</a>
+        <a href="sms:+639171234567" class="btn btn-leaf btn-sm">📱 SMS</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="modal-root"></div>
+
+  <script src="script.js"></script>
 </body>
 </html>
